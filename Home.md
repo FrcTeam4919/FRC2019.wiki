@@ -11,7 +11,37 @@ Saturday January 5th schedule (6:00am to 5:00pm) for Leodroids went to Kearny Hi
 ![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/GameStrategies.png)
 * Point Strategies
 ![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/PointStrategy.jpg)
+### Function Breakdown - Define Use Cases
+Green - easy, black - medium, red - hard
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/FunctionBreakdown.png)
+Remember one of the first critical items to figure out is the type of drive train. Wheeled (2, 3, or 4 per side), tank track, or something else. The drive train is one of first items that has to be fabricated to determine other items (functions) and how they mount and space.
+
+### Alternative Designs Brainstorming
+* Alternative 1
+
+* Alternative 2
+
+* Alternative 3
+
+* Alternative 4
+
+## Final Design
+Combination of Alternative 1 and Alternative 2
+
+### Scale Drawing Front View
+
+### Scale Drawing Side View
+
+### Scale Drawing Top View
+
+### Lift Function Design
+TBD
+
+### Key Function Design
+TBD
+
 ## Control Systems
+### Control Signals Map
 
 ### Motor Controllers
 
