@@ -47,7 +47,7 @@ TBD
 
 ## Control Systems
 ### Control Signals Map
-![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/ControlSignalsMap.jpg)
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/ControlSignalsMap.png)
 
 ### Signals Schematic
 ![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/SignalSchematic.jpg)
