@@ -59,3 +59,5 @@ TBD
 ### Pneumatic Schematic
 ![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/PneumaticSchematic.jpg)
 
+# Tribble
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/Tribble.png)
