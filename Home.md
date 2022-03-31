@@ -8,7 +8,7 @@ Saturday January 5th schedule (6:00am to 5:00pm) for Leodroids went to Kearny Hi
 ## Design Process
 ### Game Decomposition - Define Requirements
 * Game Strategies
-![](https://frcteam4919.github.io/2019/GameStrategies.png)
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/GameStrategies.png)
 * Point Strategies
 ![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/PointStrategy.jpg)
 ## Control Systems
