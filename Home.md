@@ -14,26 +14,31 @@ Saturday January 5th schedule (6:00am to 5:00pm) for Leodroids went to Kearny Hi
 ### Function Breakdown - Define Use Cases
 Green - easy, black - medium, red - hard
 ![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/FunctionBreakdown.png)
-Remember one of the first critical items to figure out is the type of drive train. Wheeled (2, 3, or 4 per side), tank track, or something else. The drive train is one of first items that has to be fabricated to determine other items (functions) and how they mount and space.
 
 ### Alternative Designs Brainstorming
+Remember one of the first critical items to figure out is the type of drive train. Wheeled (2, 3, or 4 per side), tank track, or something else. The drive train is one of first items that has to be fabricated to determine other items (functions) and how they mount and space.
+
 * Alternative 1
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/AlternativeDesign1.png)
 
 * Alternative 2
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/AlternativeDesign2.png)
 
 * Alternative 3
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/AlternativeDesign3.png)
 
 * Alternative 4
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/AlternativeDesign4.png)
 
 ## Final Design
 Combination of Alternative 1 and Alternative 2
 
 ### Scale Drawing Front View
-
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/ScaleDrawingFrontView.png)
 ### Scale Drawing Side View
-
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/ScaleDrawingSideView.png)
 ### Scale Drawing Top View
-
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/ScaleDrawingTopView.png)
 ### Lift Function Design
 TBD
 
@@ -42,8 +47,15 @@ TBD
 
 ## Control Systems
 ### Control Signals Map
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/ControlSignalsMap.jpg)
 
-### Motor Controllers
+### Signals Schematic
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/SignalSchematic.jpg)
 
-### Pneumatics
+### Power Schematic
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/PowerSchematic.jpg)
+
+
+### Pneumatic Schematic
+![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/PneumaticSchematic.jpg)
 
