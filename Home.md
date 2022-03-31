@@ -18,16 +18,16 @@ Green - easy, black - medium, red - hard
 ### Alternative Designs Brainstorming
 Remember one of the first critical items to figure out is the type of drive train. Wheeled (2, 3, or 4 per side), tank track, or something else. The drive train is one of first items that has to be fabricated to determine other items (functions) and how they mount and space.
 
-* Alternative 1
+#### Alternative 1
 ![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/AlternativeDesign1.png)
 
-* Alternative 2
+#### Alternative 2
 ![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/AlternativeDesign2.png)
 
-* Alternative 3
+#### Alternative 3
 ![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/AlternativeDesign3.png)
 
-* Alternative 4
+#### Alternative 4
 ![](https://github.com/FrcTeam4919/frcteam4919.github.io/blob/master/2019/AlternativeDesign4.png)
 
 ## Final Design
